@@ -1,2 +1,2 @@
-# glue-project
+# SCD1 PROJECT
 glue pro
