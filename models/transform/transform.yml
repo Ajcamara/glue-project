@@ -18,4 +18,4 @@ models:
 
                 - unique
 
-                - not_null
+                - not_null 

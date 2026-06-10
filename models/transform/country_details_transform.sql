@@ -117,3 +117,4 @@ COUNTRY_DRIVING_LANE,
 INSERT_DTS
 
 FROM country_details_transform
+
